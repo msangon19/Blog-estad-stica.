@@ -1,0 +1,16 @@
+"0","data(trees)
+
+# Calcular las métricas descriptivas individualmente
+media_height <- mean(trees$Height)
+mediana_height <- median(trees$Height)
+sd_height <- sd(trees$Height)
+
+# Calcular cuartiles específicos
+cuartiles <- quantile(trees$Height, probs = c(0.25, 0.50, 0.75))
+q1 <- cuartiles[1]
+q2 <- cuartiles[2] # Coincide con la mediana
+q3 <- cuartiles[3]
+"
+"2","""""r}#"""" no se reconoce como un comando interno o externo,
+programa o archivo por lotes ejecutable.
+"

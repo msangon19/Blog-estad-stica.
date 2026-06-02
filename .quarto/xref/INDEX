@@ -1,0 +1,26 @@
+{
+  "CV.qmd": {
+    "CV.html": "9d58b386"
+  },
+  "about.qmd": {
+    "about.html": "bae76fd1"
+  },
+  "posts/post-with-code/index.qmd": {
+    "index.html": "67810cb3"
+  },
+  "posts/welcome/index.qmd": {
+    "index.html": "950a6bc7"
+  },
+  "posts/inferencia-estadística/index.qmd": {
+    "index.html": "ed917c38"
+  },
+  "posts/estadística-descriptiva/index.qmd": {
+    "index.html": "b1c4a214"
+  },
+  "posts/regresión-lineal/index.qmd": {
+    "index.html": "c6e3c3df"
+  },
+  "index.qmd": {
+    "index.html": "b766c60f"
+  }
+}
